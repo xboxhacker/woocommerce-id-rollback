@@ -1,6 +1,12 @@
 jQuery(document).ready(function($) {
     'use strict';
     
+    // Submit via Enter key should behave like Analyze button
+    $('#rollback-form').on('submit', function(e) {
+        e.preventDefault();
+        $('#analyze-btn').trigger('click');
+    });
+    
     // Update next ID when target ID changes
     $('#target_id').on('input', function() {
         const targetId = parseInt($(this).val());

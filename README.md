@@ -236,6 +236,10 @@ GPL v2 or later
 
 ## Changelog
 
+### Version 1.0.2
+- Prevent hitting Enter on the Target ID field from submitting the form and blanking the screen
+- Bump plugin and asset versions so caches pick up the fix
+
 ### Version 1.0.0
 - Initial release
 - Complete rollback functionality

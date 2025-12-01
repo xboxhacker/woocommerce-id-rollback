@@ -3,7 +3,7 @@
  * Plugin Name: WooCommerce ID Rollback
  * Plugin URI: https://github.com/xboxhacker/woocommerce-id-rollback
  * Description: Safely roll back WooCommerce order numbers and WordPress post IDs with backup and restore functionality
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: XboxHacker
  * Author URI: https://github.com/xboxhacker/woocommerce-id-rollback
  * Requires at least: 5.8
@@ -60,8 +60,8 @@ class WooCommerce_ID_Rollback {
             return;
         }
         
-        wp_enqueue_style('wc-id-rollback-admin', plugin_dir_url(__FILE__) . 'assets/admin.css', array(), '1.0.0');
-        wp_enqueue_script('wc-id-rollback-admin', plugin_dir_url(__FILE__) . 'assets/admin.js', array('jquery'), '1.0.0', true);
+        wp_enqueue_style('wc-id-rollback-admin', plugin_dir_url(__FILE__) . 'assets/admin.css', array(), '1.0.2');
+        wp_enqueue_script('wc-id-rollback-admin', plugin_dir_url(__FILE__) . 'assets/admin.js', array('jquery'), '1.0.2', true);
         
         wp_localize_script('wc-id-rollback-admin', 'wcIdRollback', array(
             'ajaxurl' => admin_url('admin-ajax.php'),
